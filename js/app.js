@@ -686,7 +686,6 @@
           asociados a cada producto.
         </p>
 
-        ${searchBox()}
       </section>
 
       <section class="waste-process" aria-labelledby="waste-process-title">
@@ -723,6 +722,10 @@
           <strong>Recuerda:</strong>
           no verter al desagüe ni tratar, neutralizar o mezclar residuos sin un procedimiento autorizado.
         </div>
+      </section>
+
+      <section class="card waste-search">
+        ${searchBox()}
       </section>
 
       <div class="waste-alert" role="note">
